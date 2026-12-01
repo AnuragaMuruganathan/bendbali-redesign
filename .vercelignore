@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.vercel/
+out/
+bend-bali-audit.html
+*.log
+*.tsbuildinfo
+.env*
